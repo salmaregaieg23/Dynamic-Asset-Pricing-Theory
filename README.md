@@ -1,0 +1,1 @@
+The final project should be viewed as the excel file containing the data, the finalmodel.py as the final model, and the pdf report for the paper covering the project. Other python files represent previous models elaborated, fully explained in the report. The R file contains the goodness of fit code.
